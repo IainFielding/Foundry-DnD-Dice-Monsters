@@ -10,8 +10,6 @@
  *
  * It's best kept to squashing, leaning and shifting, as the sides are flat and have few points to move.
  *
- * `SOUNDS` is what it sounds like as it hits things: a name, and how many of those there are in `assets/sounds`.
- *
  * `KINDS` is how many kinds of it there are to pick from, which its look has as `dndKind`, from 0. Their names are in `lang`.
  */
 export const BENDS = {
@@ -32,18 +30,5 @@ export const BENDS = {
   elderbrain: /* glsl */`
     // It throbs, a little
     at *= 1.0 + (0.022 * sin(time * 1.4)) - (0.07 * hit * cos(since * 18.0));`
-};
-export const SOUNDS = {
-  gelatinous: { name: "wet", count: 6 },
-  mimic: { name: "wood", count: 6 },
-  rustmonster: { name: "plate", count: 6 },
-  umberhulk: { name: "shell", count: 6 },
-  purpleworm: { name: "wet", count: 6 },
-  elderbrain: { name: "wet", count: 6 },
-  flumph: { name: "wet", count: 6 },
-  mummy: { name: "cloth", count: 6 },
-  kraken: { name: "wet", count: 6 },
-  tarrasque: { name: "stone", count: 6 },
-  slaad: { name: "wet", count: 6 }
 };
 export const KINDS = { slaad: 5 };
