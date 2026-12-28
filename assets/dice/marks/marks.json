@@ -1,0 +1,173 @@
+{
+ "dice": {
+  "d10": {
+   "cell": 480,
+   "column": 1,
+   "row": 2,
+   "middle": [
+    240,
+    318
+   ],
+   "across": 208,
+   "big": 1.0103
+  },
+  "d100": {
+   "cell": 480,
+   "column": 1,
+   "row": 2,
+   "middle": [
+    240,
+    318
+   ],
+   "across": 208,
+   "big": 1.0
+  },
+  "d12": {
+   "cell": 480,
+   "column": 3,
+   "row": 2,
+   "middle": [
+    239,
+    263
+   ],
+   "across": 291,
+   "big": 1.3541
+  },
+  "d2": {
+   "cell": 768,
+   "column": 1,
+   "row": 0,
+   "middle": [
+    383,
+    383
+   ],
+   "across": 548,
+   "big": 2.1119
+  },
+  "d20": {
+   "cell": 400,
+   "column": 4,
+   "row": 3,
+   "middle": [
+    199,
+    255
+   ],
+   "across": 181,
+   "big": 1.0529
+  },
+  "d6": {
+   "cell": 512,
+   "column": 2,
+   "row": 1,
+   "middle": [
+    255,
+    255
+   ],
+   "across": 353,
+   "big": 1.5741
+  },
+  "d8": {
+   "cell": 480,
+   "column": 3,
+   "row": 1,
+   "middle": [
+    239,
+    306
+   ],
+   "across": 213,
+   "big": 1.1534
+  }
+ },
+ "letters": {
+  "beholder": [
+   244,
+   255,
+   240
+  ],
+  "gelatinous": [
+   12,
+   52,
+   44
+  ],
+  "mimic": [
+   255,
+   240,
+   204
+  ],
+  "owlbear": [
+   255,
+   248,
+   224
+  ],
+  "rustmonster": [
+   255,
+   255,
+   255
+  ],
+  "displacer": [
+   240,
+   248,
+   255
+  ],
+  "umberhulk": [
+   255,
+   244,
+   220
+  ],
+  "purpleworm": [
+   255,
+   248,
+   232
+  ],
+  "elderbrain": [
+   255,
+   250,
+   248
+  ],
+  "flumph": [
+   255,
+   252,
+   240
+  ],
+  "mummy": [
+   44,
+   24,
+   8
+  ],
+  "medusa": [
+   248,
+   255,
+   224
+  ],
+  "willowisp": [
+   240,
+   255,
+   248
+  ],
+  "kraken": [
+   240,
+   255,
+   255
+  ],
+  "tarrasque": [
+   255,
+   251,
+   232
+  ],
+  "unicorn": [
+   92,
+   44,
+   120
+  ],
+  "slaad": [
+   255,
+   251,
+   232
+  ]
+ },
+ "carved": [
+  "gelatinous",
+  "mummy",
+  "unicorn"
+ ]
+}
